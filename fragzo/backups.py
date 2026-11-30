@@ -8,6 +8,7 @@ import shutil
 import logging
 from datetime import datetime
 from pathlib import Path
+from typing import Optional
 
 from config import DB_PATH, BACKUP_DIR, MAX_BACKUPS, DATA_DIR
 
@@ -95,7 +96,3 @@ def list_backups() -> list[str]:
     except Exception as e:
         logger.error(f"List backups failed: {e}")
         return []
-
-
-# Импортируем Optional для type hints
-from typing import Optional

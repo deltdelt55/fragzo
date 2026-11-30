@@ -6,7 +6,9 @@
 import os
 
 # Telegram бот токен (из @BotFather)
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9267878329:AAGARdPVfy5SEnrB76Efc_F0fS3LbNBxVcc")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "")
+if not BOT_TOKEN:
+    raise RuntimeError("BOT_TOKEN is not set. Add it to environment variables.")
 
 # Telegram ID администраторов (через запятую)
 ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip()]
