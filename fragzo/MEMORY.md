@@ -1,0 +1,5 @@
+- [Fix bot.py line 29 import](bot_fix_import.md) — Removed `init_db, get_db` from security import; defined `get_db()` locally
+- [Added `get_db()` function to bot.py](get_db_fix.md) — sqlite3.connect('data/teammates.db') needed by init_db()
+- [Added VIP_PRICES and DATA_DIR to config.py](config_fix.md) — Required by payments.py
+- [Verified all module imports work](import_verification.md) — All core modules import successfully
+- [Bot launch command ready](launch_bot.md) — `python bot.py` from fragzo directory
